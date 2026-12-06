@@ -1,1 +1,1 @@
-# shreya
+# Django Project Files
